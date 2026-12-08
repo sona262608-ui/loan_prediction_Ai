@@ -1,0 +1,501 @@
+ApplicantIncome,LoanAmount,Credit_Score,Employment_Status,Education,Loan_Status
+141958,427812,404,Self-Employed,Graduate,Rejected
+35795,318246,398,Salaried,Graduate,Rejected
+20860,755696,810,Self-Employed,Graduate,Rejected
+123694,168015,684,Self-Employed,Graduate,Approved
+148106,790674,704,Salaried,Not Graduate,Approved
+139879,304079,817,Self-Employed,Graduate,Approved
+130268,600929,775,Self-Employed,Graduate,Approved
+96820,739944,736,Self-Employed,Not Graduate,Approved
+74886,738105,322,Self-Employed,Not Graduate,Rejected
+26265,563758,757,Salaried,Not Graduate,Approved
+102386,990597,382,Salaried,Graduate,Rejected
+148214,415890,444,Self-Employed,Graduate,Rejected
+57194,495101,384,Salaried,Graduate,Rejected
+107498,86631,377,Salaried,Not Graduate,Rejected
+132727,816577,756,Salaried,Not Graduate,Approved
+146324,122991,300,Salaried,Graduate,Rejected
+64131,54014,350,Salaried,Not Graduate,Rejected
+80263,323237,745,Self-Employed,Not Graduate,Approved
+36023,68070,748,Salaried,Not Graduate,Approved
+61090,872209,787,Salaried,Graduate,Approved
+87221,106958,333,Salaried,Not Graduate,Rejected
+84820,132074,647,Salaried,Not Graduate,Rejected
+20769,585017,394,Self-Employed,Graduate,Rejected
+79735,805073,371,Self-Employed,Graduate,Rejected
+82955,226089,453,Self-Employed,Not Graduate,Rejected
+84925,247392,549,Self-Employed,Not Graduate,Rejected
+141637,208823,737,Salaried,Graduate,Approved
+87969,680152,417,Self-Employed,Graduate,Rejected
+25311,443002,605,Salaried,Not Graduate,Rejected
+123355,783429,567,Salaried,Not Graduate,Rejected
+124724,548863,353,Salaried,Not Graduate,Rejected
+103104,417654,535,Salaried,Not Graduate,Rejected
+73707,629036,688,Salaried,Graduate,Approved
+105305,580089,700,Self-Employed,Not Graduate,Approved
+48693,200262,602,Self-Employed,Not Graduate,Rejected
+91932,492905,506,Self-Employed,Graduate,Rejected
+147723,285362,528,Self-Employed,Not Graduate,Rejected
+113016,494209,374,Salaried,Graduate,Rejected
+126970,603880,734,Self-Employed,Not Graduate,Approved
+45658,847079,402,Salaried,Not Graduate,Rejected
+104478,714076,721,Self-Employed,Graduate,Approved
+142537,269963,605,Salaried,Graduate,Rejected
+38431,530761,397,Salaried,Not Graduate,Rejected
+22747,298710,634,Self-Employed,Not Graduate,Rejected
+143855,270984,734,Salaried,Not Graduate,Approved
+79150,947059,746,Salaried,Graduate,Approved
+85725,906748,607,Self-Employed,Not Graduate,Rejected
+149981,832355,548,Salaried,Graduate,Rejected
+104654,314512,465,Self-Employed,Graduate,Rejected
+55773,651863,780,Self-Employed,Not Graduate,Approved
+139346,318799,634,Self-Employed,Graduate,Rejected
+87435,287549,841,Salaried,Not Graduate,Approved
+76886,644319,405,Salaried,Not Graduate,Rejected
+86803,534299,380,Salaried,Not Graduate,Rejected
+51551,662210,432,Self-Employed,Not Graduate,Rejected
+136216,498982,437,Salaried,Not Graduate,Rejected
+31394,174046,483,Self-Employed,Graduate,Rejected
+89092,456619,700,Self-Employed,Graduate,Approved
+23890,82097,629,Salaried,Not Graduate,Rejected
+61606,716326,807,Self-Employed,Not Graduate,Approved
+116276,699150,368,Salaried,Graduate,Rejected
+145768,280229,845,Salaried,Graduate,Approved
+100038,168834,352,Salaried,Graduate,Rejected
+107313,143848,749,Salaried,Graduate,Approved
+30627,102921,504,Salaried,Not Graduate,Rejected
+28792,755086,425,Self-Employed,Not Graduate,Rejected
+128859,700429,342,Self-Employed,Graduate,Rejected
+128557,755660,410,Self-Employed,Not Graduate,Rejected
+93969,334821,482,Salaried,Graduate,Rejected
+63001,105609,394,Salaried,Not Graduate,Rejected
+96552,277897,673,Salaried,Graduate,Approved
+43897,81024,819,Self-Employed,Not Graduate,Approved
+88148,120313,659,Salaried,Graduate,Approved
+141729,439957,580,Self-Employed,Graduate,Rejected
+144243,234078,494,Self-Employed,Not Graduate,Rejected
+140923,407429,494,Salaried,Graduate,Rejected
+140174,982842,392,Salaried,Not Graduate,Rejected
+43483,511243,360,Self-Employed,Not Graduate,Rejected
+144358,163632,350,Salaried,Graduate,Rejected
+68555,987012,702,Self-Employed,Not Graduate,Approved
+145436,301451,304,Salaried,Not Graduate,Rejected
+37159,53051,765,Salaried,Not Graduate,Approved
+130510,754107,833,Self-Employed,Not Graduate,Approved
+126530,426836,704,Salaried,Not Graduate,Approved
+100077,661523,812,Self-Employed,Graduate,Approved
+55920,771772,532,Salaried,Not Graduate,Rejected
+112067,239407,823,Self-Employed,Not Graduate,Approved
+87121,499395,645,Self-Employed,Not Graduate,Rejected
+89479,999597,345,Salaried,Not Graduate,Rejected
+109475,512894,845,Self-Employed,Not Graduate,Approved
+39457,261810,377,Salaried,Graduate,Rejected
+86557,777975,372,Salaried,Not Graduate,Rejected
+97189,123523,548,Salaried,Graduate,Rejected
+129109,810463,346,Self-Employed,Graduate,Rejected
+98953,144476,420,Self-Employed,Graduate,Rejected
+72995,283841,513,Salaried,Graduate,Rejected
+60757,853451,538,Salaried,Not Graduate,Rejected
+29692,920045,355,Self-Employed,Graduate,Rejected
+65758,272866,649,Salaried,Graduate,Rejected
+149425,136672,406,Salaried,Not Graduate,Rejected
+92409,648135,347,Self-Employed,Not Graduate,Rejected
+91211,394894,636,Salaried,Not Graduate,Rejected
+85697,784994,325,Self-Employed,Graduate,Rejected
+57065,78251,556,Salaried,Not Graduate,Rejected
+112093,677769,307,Self-Employed,Not Graduate,Rejected
+119299,424710,552,Salaried,Graduate,Rejected
+149293,600233,602,Salaried,Not Graduate,Rejected
+52606,927284,355,Self-Employed,Not Graduate,Rejected
+147791,82217,825,Salaried,Not Graduate,Approved
+31534,58308,773,Self-Employed,Not Graduate,Approved
+114663,318093,327,Salaried,Graduate,Rejected
+60397,233062,377,Self-Employed,Not Graduate,Rejected
+146678,444366,515,Self-Employed,Not Graduate,Rejected
+111387,794840,685,Self-Employed,Graduate,Approved
+21016,150235,664,Self-Employed,Not Graduate,Approved
+109789,124740,825,Salaried,Graduate,Approved
+75591,428496,611,Salaried,Not Graduate,Rejected
+109812,903049,306,Self-Employed,Graduate,Rejected
+43247,800201,302,Self-Employed,Graduate,Rejected
+44300,853328,662,Self-Employed,Graduate,Approved
+94065,967230,807,Salaried,Graduate,Approved
+102798,227247,573,Salaried,Not Graduate,Rejected
+29268,713165,805,Salaried,Graduate,Approved
+106807,579525,314,Salaried,Not Graduate,Rejected
+32185,70056,491,Self-Employed,Graduate,Rejected
+83704,226615,784,Self-Employed,Graduate,Approved
+106779,237628,327,Self-Employed,Graduate,Rejected
+59099,688836,338,Salaried,Not Graduate,Rejected
+28571,423632,572,Salaried,Graduate,Rejected
+143372,184415,530,Salaried,Not Graduate,Rejected
+125512,456716,385,Self-Employed,Not Graduate,Rejected
+58044,496438,773,Self-Employed,Not Graduate,Approved
+71214,603663,425,Salaried,Not Graduate,Rejected
+81228,715022,836,Self-Employed,Not Graduate,Approved
+134752,591252,444,Salaried,Not Graduate,Rejected
+68984,687717,824,Salaried,Not Graduate,Approved
+60774,302764,511,Self-Employed,Not Graduate,Rejected
+22568,764998,324,Salaried,Not Graduate,Rejected
+140151,516882,693,Self-Employed,Graduate,Approved
+82592,790427,366,Salaried,Graduate,Rejected
+87563,562153,532,Self-Employed,Graduate,Rejected
+22695,117215,408,Self-Employed,Graduate,Rejected
+144375,905474,445,Self-Employed,Graduate,Rejected
+68190,194356,410,Salaried,Not Graduate,Rejected
+25258,253861,527,Salaried,Not Graduate,Rejected
+107538,405612,410,Self-Employed,Not Graduate,Rejected
+59504,504605,769,Self-Employed,Not Graduate,Approved
+53159,59435,333,Salaried,Not Graduate,Rejected
+33986,497556,668,Salaried,Not Graduate,Approved
+81858,749438,724,Salaried,Not Graduate,Approved
+149312,915264,817,Self-Employed,Graduate,Approved
+32666,625581,581,Salaried,Graduate,Rejected
+58660,128781,619,Salaried,Graduate,Rejected
+23561,241475,742,Self-Employed,Graduate,Approved
+46854,210196,614,Salaried,Not Graduate,Rejected
+84505,276507,676,Salaried,Not Graduate,Approved
+124488,356063,588,Salaried,Not Graduate,Rejected
+72251,814121,736,Self-Employed,Graduate,Approved
+42662,826665,576,Self-Employed,Not Graduate,Rejected
+28392,740607,802,Self-Employed,Not Graduate,Approved
+50535,171172,815,Self-Employed,Not Graduate,Approved
+98603,406902,649,Self-Employed,Graduate,Rejected
+133569,534963,745,Self-Employed,Not Graduate,Approved
+72256,505968,649,Self-Employed,Graduate,Rejected
+109135,368717,436,Salaried,Graduate,Rejected
+147478,109101,542,Salaried,Graduate,Rejected
+55222,545972,842,Self-Employed,Graduate,Approved
+97373,338790,339,Salaried,Not Graduate,Rejected
+99575,940617,528,Salaried,Graduate,Rejected
+143684,597337,847,Self-Employed,Graduate,Approved
+116354,784965,522,Salaried,Not Graduate,Rejected
+104651,410260,305,Salaried,Not Graduate,Rejected
+83335,933811,621,Salaried,Graduate,Rejected
+30965,642673,767,Salaried,Not Graduate,Approved
+44538,700419,374,Salaried,Graduate,Rejected
+128066,483374,303,Self-Employed,Graduate,Rejected
+90592,770777,417,Self-Employed,Graduate,Rejected
+118018,597577,803,Self-Employed,Graduate,Approved
+133252,422370,740,Salaried,Not Graduate,Approved
+28110,937225,493,Self-Employed,Graduate,Rejected
+99309,321967,691,Salaried,Not Graduate,Approved
+47266,241232,325,Salaried,Not Graduate,Rejected
+72992,354119,734,Salaried,Not Graduate,Approved
+102948,59540,472,Salaried,Not Graduate,Rejected
+142073,590652,599,Self-Employed,Graduate,Rejected
+118806,447827,625,Self-Employed,Not Graduate,Rejected
+26910,601951,709,Salaried,Graduate,Approved
+130989,101991,417,Self-Employed,Not Graduate,Rejected
+110982,238751,524,Salaried,Not Graduate,Rejected
+141626,416326,831,Self-Employed,Graduate,Approved
+139176,736337,412,Self-Employed,Graduate,Rejected
+20206,668992,439,Salaried,Graduate,Rejected
+107054,99115,300,Self-Employed,Not Graduate,Rejected
+107897,403151,389,Salaried,Not Graduate,Rejected
+142409,793583,619,Self-Employed,Graduate,Rejected
+43419,241962,849,Salaried,Graduate,Approved
+70636,771747,438,Salaried,Graduate,Rejected
+142546,199143,810,Self-Employed,Graduate,Approved
+134238,764635,558,Self-Employed,Not Graduate,Rejected
+70015,586226,309,Salaried,Graduate,Rejected
+137478,403824,560,Self-Employed,Graduate,Rejected
+142096,54000,471,Self-Employed,Graduate,Rejected
+127059,775948,312,Salaried,Graduate,Rejected
+74268,937474,467,Salaried,Not Graduate,Rejected
+130687,405754,620,Self-Employed,Graduate,Rejected
+107939,301492,618,Salaried,Not Graduate,Rejected
+38141,940123,628,Salaried,Graduate,Rejected
+100356,549522,849,Salaried,Graduate,Approved
+125878,541072,718,Self-Employed,Not Graduate,Approved
+91910,88304,394,Self-Employed,Graduate,Rejected
+76044,554999,617,Salaried,Not Graduate,Rejected
+87214,381593,535,Self-Employed,Not Graduate,Rejected
+137930,657274,633,Salaried,Graduate,Rejected
+139324,201836,675,Self-Employed,Not Graduate,Approved
+53827,158940,758,Salaried,Not Graduate,Approved
+75820,874926,436,Salaried,Not Graduate,Rejected
+82623,315517,846,Self-Employed,Not Graduate,Approved
+101734,717521,812,Salaried,Not Graduate,Approved
+95450,671820,595,Self-Employed,Not Graduate,Rejected
+113426,929090,619,Self-Employed,Not Graduate,Rejected
+137845,435777,648,Salaried,Not Graduate,Rejected
+42299,674674,528,Salaried,Graduate,Rejected
+63585,601638,569,Self-Employed,Graduate,Rejected
+129225,667296,590,Salaried,Not Graduate,Rejected
+84044,930729,464,Salaried,Graduate,Rejected
+62557,599639,304,Salaried,Not Graduate,Rejected
+69080,662956,678,Salaried,Not Graduate,Approved
+129556,688873,377,Salaried,Graduate,Rejected
+22693,982809,709,Self-Employed,Not Graduate,Rejected
+115003,387497,431,Self-Employed,Not Graduate,Rejected
+115259,257869,341,Salaried,Not Graduate,Rejected
+132235,115953,388,Salaried,Not Graduate,Rejected
+89163,893890,701,Salaried,Graduate,Approved
+45939,550328,595,Self-Employed,Not Graduate,Rejected
+68925,856790,594,Salaried,Not Graduate,Rejected
+62941,53267,825,Self-Employed,Not Graduate,Approved
+41834,132745,721,Self-Employed,Graduate,Approved
+38047,926020,322,Self-Employed,Not Graduate,Rejected
+46105,874945,442,Salaried,Graduate,Rejected
+95766,207164,444,Self-Employed,Graduate,Rejected
+35707,585626,524,Salaried,Not Graduate,Rejected
+41976,181484,802,Self-Employed,Not Graduate,Approved
+64262,581831,403,Salaried,Graduate,Rejected
+145117,942323,338,Self-Employed,Not Graduate,Rejected
+43776,110692,497,Salaried,Graduate,Rejected
+50080,270156,690,Self-Employed,Graduate,Approved
+148376,273992,478,Salaried,Not Graduate,Rejected
+86842,566771,747,Salaried,Not Graduate,Approved
+81373,880857,799,Salaried,Graduate,Approved
+26776,613044,314,Salaried,Graduate,Rejected
+112787,593176,588,Self-Employed,Graduate,Rejected
+147948,741095,777,Self-Employed,Graduate,Approved
+75016,883727,530,Salaried,Not Graduate,Rejected
+29474,164352,719,Self-Employed,Not Graduate,Approved
+125830,919474,456,Salaried,Not Graduate,Rejected
+78053,135999,849,Salaried,Not Graduate,Approved
+41959,67955,740,Self-Employed,Not Graduate,Approved
+25530,874273,396,Salaried,Graduate,Rejected
+114856,120640,710,Salaried,Not Graduate,Approved
+139101,246582,588,Self-Employed,Not Graduate,Rejected
+23748,794086,553,Salaried,Not Graduate,Rejected
+117504,450573,495,Salaried,Not Graduate,Rejected
+118098,475695,821,Salaried,Not Graduate,Approved
+33545,111476,816,Salaried,Graduate,Approved
+147659,356955,417,Self-Employed,Graduate,Rejected
+86199,217280,458,Self-Employed,Graduate,Rejected
+54766,725510,527,Self-Employed,Not Graduate,Rejected
+93530,645468,515,Salaried,Graduate,Rejected
+113557,748646,314,Salaried,Graduate,Rejected
+81087,687144,456,Self-Employed,Not Graduate,Rejected
+115839,904882,560,Salaried,Not Graduate,Rejected
+136183,464568,456,Salaried,Not Graduate,Rejected
+88840,236141,346,Salaried,Graduate,Rejected
+138451,948320,623,Salaried,Graduate,Rejected
+74384,684736,429,Self-Employed,Not Graduate,Rejected
+71005,588685,710,Self-Employed,Not Graduate,Approved
+66576,228031,394,Self-Employed,Graduate,Rejected
+59353,968232,591,Salaried,Graduate,Rejected
+82003,169180,582,Self-Employed,Not Graduate,Rejected
+103211,116234,368,Self-Employed,Not Graduate,Rejected
+72733,614242,310,Salaried,Graduate,Rejected
+85318,228352,553,Salaried,Not Graduate,Rejected
+129953,129459,849,Self-Employed,Graduate,Approved
+109474,459995,433,Self-Employed,Graduate,Rejected
+43664,245004,322,Self-Employed,Graduate,Rejected
+87172,516152,645,Self-Employed,Graduate,Rejected
+105616,991970,601,Salaried,Not Graduate,Rejected
+145879,775256,662,Self-Employed,Not Graduate,Approved
+113264,109163,695,Self-Employed,Graduate,Approved
+135386,525853,517,Salaried,Graduate,Rejected
+46736,101934,440,Self-Employed,Graduate,Rejected
+114209,770255,509,Salaried,Graduate,Rejected
+123041,475523,759,Salaried,Graduate,Approved
+132859,890530,655,Salaried,Not Graduate,Approved
+132181,504137,623,Self-Employed,Not Graduate,Rejected
+20854,55486,432,Self-Employed,Not Graduate,Rejected
+110084,189407,426,Salaried,Not Graduate,Rejected
+58623,923332,405,Self-Employed,Graduate,Rejected
+27392,700308,677,Self-Employed,Graduate,Approved
+75680,677083,350,Salaried,Graduate,Rejected
+146354,270184,328,Salaried,Graduate,Rejected
+66717,716490,761,Self-Employed,Graduate,Approved
+139937,399652,595,Salaried,Not Graduate,Rejected
+107092,811315,596,Self-Employed,Graduate,Rejected
+70859,692612,706,Self-Employed,Not Graduate,Approved
+145657,372710,704,Self-Employed,Not Graduate,Approved
+124095,247775,645,Self-Employed,Not Graduate,Rejected
+46309,339336,719,Salaried,Not Graduate,Approved
+107455,837494,481,Salaried,Graduate,Rejected
+83734,658364,300,Salaried,Not Graduate,Rejected
+90467,139780,670,Salaried,Not Graduate,Approved
+72662,202617,730,Self-Employed,Not Graduate,Approved
+118506,595977,608,Self-Employed,Graduate,Rejected
+129751,847606,436,Salaried,Graduate,Rejected
+138906,400605,501,Self-Employed,Graduate,Rejected
+32688,962606,735,Self-Employed,Not Graduate,Approved
+45342,939465,612,Self-Employed,Not Graduate,Rejected
+57157,583636,416,Salaried,Graduate,Rejected
+87863,991218,543,Salaried,Not Graduate,Rejected
+126308,88102,836,Salaried,Graduate,Approved
+72083,124460,374,Self-Employed,Graduate,Rejected
+126081,414778,685,Salaried,Not Graduate,Approved
+85733,139930,509,Salaried,Not Graduate,Rejected
+109045,581089,774,Salaried,Not Graduate,Approved
+54698,677438,717,Salaried,Not Graduate,Approved
+130078,777627,646,Salaried,Graduate,Rejected
+100623,229208,828,Salaried,Graduate,Approved
+42671,204697,478,Self-Employed,Graduate,Rejected
+45184,263945,481,Self-Employed,Graduate,Rejected
+113384,281915,324,Salaried,Graduate,Rejected
+62107,777952,479,Salaried,Not Graduate,Rejected
+106202,258124,800,Self-Employed,Graduate,Approved
+129893,487477,460,Self-Employed,Graduate,Rejected
+71663,575830,476,Salaried,Graduate,Rejected
+35708,333821,584,Salaried,Not Graduate,Rejected
+111906,227804,362,Salaried,Not Graduate,Rejected
+69811,755703,455,Salaried,Not Graduate,Rejected
+22811,89081,768,Self-Employed,Not Graduate,Approved
+76250,768216,348,Salaried,Graduate,Rejected
+132547,405249,383,Salaried,Graduate,Rejected
+92082,269930,660,Salaried,Not Graduate,Approved
+144249,855497,447,Salaried,Not Graduate,Rejected
+54754,567313,641,Self-Employed,Graduate,Rejected
+115742,264532,775,Self-Employed,Graduate,Approved
+126642,662380,362,Self-Employed,Not Graduate,Rejected
+31411,569332,659,Salaried,Not Graduate,Approved
+22911,366837,626,Salaried,Not Graduate,Rejected
+87270,339106,440,Self-Employed,Not Graduate,Rejected
+103763,78295,514,Salaried,Graduate,Rejected
+28680,63807,734,Salaried,Graduate,Approved
+104896,485564,617,Self-Employed,Graduate,Rejected
+103879,207504,331,Self-Employed,Not Graduate,Rejected
+91295,288067,584,Self-Employed,Not Graduate,Rejected
+108614,535008,604,Self-Employed,Graduate,Rejected
+120689,742440,728,Salaried,Graduate,Approved
+31111,444540,776,Salaried,Graduate,Approved
+57504,927699,585,Self-Employed,Graduate,Rejected
+21802,567923,443,Salaried,Not Graduate,Rejected
+28155,216981,723,Self-Employed,Graduate,Approved
+93656,794699,318,Self-Employed,Graduate,Rejected
+59384,69870,317,Salaried,Graduate,Rejected
+132561,253196,670,Self-Employed,Graduate,Approved
+67254,298683,474,Salaried,Graduate,Rejected
+41918,284677,493,Salaried,Graduate,Rejected
+105981,76790,801,Salaried,Graduate,Approved
+80713,693162,412,Salaried,Not Graduate,Rejected
+50306,861721,413,Self-Employed,Not Graduate,Rejected
+36646,498345,521,Salaried,Not Graduate,Rejected
+66843,799074,563,Self-Employed,Not Graduate,Rejected
+140975,537462,354,Self-Employed,Graduate,Rejected
+116601,589773,757,Self-Employed,Not Graduate,Approved
+110735,880914,461,Self-Employed,Not Graduate,Rejected
+127512,136188,679,Salaried,Graduate,Approved
+36371,579036,386,Salaried,Graduate,Rejected
+97371,792129,354,Self-Employed,Not Graduate,Rejected
+131472,714795,775,Self-Employed,Not Graduate,Approved
+22049,840141,477,Salaried,Graduate,Rejected
+51616,698249,690,Self-Employed,Not Graduate,Approved
+123727,80355,648,Salaried,Graduate,Rejected
+132893,761131,307,Self-Employed,Graduate,Rejected
+146603,501015,612,Salaried,Graduate,Rejected
+40932,456332,742,Self-Employed,Graduate,Approved
+137796,206542,627,Self-Employed,Not Graduate,Rejected
+49855,223416,353,Salaried,Graduate,Rejected
+81434,355062,538,Self-Employed,Graduate,Rejected
+92694,888656,528,Self-Employed,Not Graduate,Rejected
+63016,613586,350,Salaried,Graduate,Rejected
+27400,551708,563,Self-Employed,Not Graduate,Rejected
+137858,916651,717,Salaried,Not Graduate,Approved
+62642,111629,395,Salaried,Not Graduate,Rejected
+35151,378184,387,Self-Employed,Graduate,Rejected
+71407,542734,377,Self-Employed,Not Graduate,Rejected
+86690,805195,587,Self-Employed,Not Graduate,Rejected
+24499,340160,419,Self-Employed,Graduate,Rejected
+26295,598248,790,Self-Employed,Not Graduate,Approved
+140885,870023,751,Self-Employed,Not Graduate,Approved
+146071,263920,799,Self-Employed,Not Graduate,Approved
+79040,939765,464,Salaried,Not Graduate,Rejected
+32183,292804,481,Self-Employed,Not Graduate,Rejected
+49299,426965,768,Salaried,Graduate,Approved
+32874,510857,306,Self-Employed,Not Graduate,Rejected
+136336,872827,629,Self-Employed,Not Graduate,Rejected
+52711,554492,450,Salaried,Graduate,Rejected
+25539,703983,384,Self-Employed,Graduate,Rejected
+127941,465916,446,Self-Employed,Graduate,Rejected
+73351,871052,680,Salaried,Not Graduate,Approved
+81267,808574,847,Self-Employed,Graduate,Approved
+143133,178148,584,Self-Employed,Not Graduate,Rejected
+68354,856991,381,Self-Employed,Not Graduate,Rejected
+146063,536261,813,Salaried,Graduate,Approved
+22557,405540,822,Self-Employed,Graduate,Approved
+58360,242714,685,Self-Employed,Not Graduate,Approved
+102018,781899,770,Self-Employed,Graduate,Approved
+22200,333876,418,Self-Employed,Not Graduate,Rejected
+132476,309747,695,Salaried,Graduate,Approved
+88497,665650,831,Salaried,Graduate,Approved
+66975,473570,560,Self-Employed,Graduate,Rejected
+41357,325987,555,Self-Employed,Not Graduate,Rejected
+139121,688353,525,Salaried,Graduate,Rejected
+97505,908158,352,Salaried,Not Graduate,Rejected
+22869,67640,799,Self-Employed,Not Graduate,Approved
+146114,102528,805,Salaried,Not Graduate,Approved
+81135,874845,663,Self-Employed,Not Graduate,Approved
+70108,309214,579,Salaried,Graduate,Rejected
+132296,889070,457,Salaried,Not Graduate,Rejected
+114179,551108,358,Salaried,Not Graduate,Rejected
+110272,684421,427,Salaried,Graduate,Rejected
+58467,418501,414,Self-Employed,Not Graduate,Rejected
+43328,774226,508,Salaried,Graduate,Rejected
+139181,200159,825,Salaried,Not Graduate,Approved
+111412,222502,820,Self-Employed,Graduate,Approved
+106831,205576,536,Salaried,Not Graduate,Rejected
+23987,974618,580,Salaried,Graduate,Rejected
+78871,915291,658,Self-Employed,Not Graduate,Approved
+42399,936089,500,Salaried,Not Graduate,Rejected
+148391,978479,577,Self-Employed,Graduate,Rejected
+66214,61023,534,Self-Employed,Graduate,Rejected
+119522,595735,793,Self-Employed,Graduate,Approved
+106416,438043,303,Self-Employed,Graduate,Rejected
+90271,336103,741,Salaried,Not Graduate,Approved
+64064,116203,328,Self-Employed,Not Graduate,Rejected
+145615,955588,408,Salaried,Graduate,Rejected
+90091,210775,374,Salaried,Not Graduate,Rejected
+127450,59337,445,Salaried,Graduate,Rejected
+60818,620715,427,Salaried,Graduate,Rejected
+65525,564723,341,Salaried,Not Graduate,Rejected
+39830,373673,655,Salaried,Not Graduate,Approved
+37429,414167,340,Salaried,Not Graduate,Rejected
+26893,396809,333,Salaried,Not Graduate,Rejected
+136381,680075,316,Salaried,Not Graduate,Rejected
+99909,737281,452,Salaried,Not Graduate,Rejected
+67333,345451,677,Self-Employed,Not Graduate,Approved
+23436,470571,641,Self-Employed,Graduate,Rejected
+94290,177016,326,Self-Employed,Graduate,Rejected
+96213,841267,586,Salaried,Graduate,Rejected
+25895,594447,467,Self-Employed,Graduate,Rejected
+39738,547562,567,Self-Employed,Graduate,Rejected
+50746,752965,754,Self-Employed,Not Graduate,Approved
+69377,433934,700,Salaried,Graduate,Approved
+68404,942048,775,Salaried,Graduate,Approved
+74045,915184,429,Salaried,Graduate,Rejected
+117888,367428,662,Salaried,Graduate,Approved
+149307,369187,591,Self-Employed,Graduate,Rejected
+59790,740907,670,Self-Employed,Graduate,Approved
+127455,933439,328,Self-Employed,Graduate,Rejected
+25600,132844,448,Self-Employed,Not Graduate,Rejected
+114660,601820,595,Salaried,Not Graduate,Rejected
+113179,215421,310,Salaried,Graduate,Rejected
+60764,172402,811,Salaried,Not Graduate,Approved
+94543,168012,412,Self-Employed,Not Graduate,Rejected
+65714,488661,486,Salaried,Not Graduate,Rejected
+76835,448929,526,Salaried,Not Graduate,Rejected
+122946,630466,609,Self-Employed,Graduate,Rejected
+148191,623695,397,Self-Employed,Not Graduate,Rejected
+129616,513556,354,Salaried,Not Graduate,Rejected
+125983,625278,705,Salaried,Not Graduate,Approved
+93744,179473,368,Salaried,Graduate,Rejected
+76491,528007,611,Salaried,Graduate,Rejected
+144123,894573,588,Salaried,Graduate,Rejected
+38589,467009,847,Salaried,Graduate,Approved
+63484,368714,447,Self-Employed,Graduate,Rejected
+102989,276156,766,Self-Employed,Graduate,Approved
+56212,218964,543,Self-Employed,Graduate,Rejected
+63525,575303,790,Salaried,Not Graduate,Approved
+67202,111813,806,Self-Employed,Not Graduate,Approved
+52635,77712,664,Salaried,Not Graduate,Approved
+83208,674785,781,Salaried,Graduate,Approved
+53828,975919,500,Self-Employed,Graduate,Rejected
+38711,817214,453,Salaried,Graduate,Rejected
+23420,162816,749,Salaried,Graduate,Approved
+116752,178778,800,Self-Employed,Graduate,Approved
+20301,636580,372,Self-Employed,Not Graduate,Rejected
+65236,335977,595,Self-Employed,Not Graduate,Rejected
+135294,185230,316,Salaried,Graduate,Rejected
+137858,768040,516,Self-Employed,Graduate,Rejected
+86235,856741,360,Self-Employed,Graduate,Rejected
+74240,319114,341,Salaried,Graduate,Rejected
+144019,384618,324,Self-Employed,Not Graduate,Rejected
+85726,882972,338,Self-Employed,Graduate,Rejected
+30492,201456,430,Self-Employed,Graduate,Rejected
