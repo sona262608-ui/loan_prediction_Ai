@@ -6,3 +6,4 @@ google-genai
 plotly
 xgboost
 fpdf2
+requests
