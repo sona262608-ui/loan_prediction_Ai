@@ -429,7 +429,8 @@ with main_tab2:
                         title="Model Performance Comparison Across Key Metrics")
     st.plotly_chart(fig_models, use_container_width=True)
 
-    best_model = model_metrics_df.sort_values(by="F1-Score (%)", ascending=False).iloc["Model"]
+    best_model = model_metrics_df.sort_values(by="F1-Score (%)", ascending=False)["Model"].values.item(0)
+
     st.success(f"🏆 **Top Performing Model:** **{best_model}** achieves the highest balanced F1-Score on this dataset.")
 
 st.divider()
