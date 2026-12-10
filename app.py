@@ -21,7 +21,7 @@ except Exception:
 
 def ask_gemini_advisor(prompt_text):
     host = ".".join(["generativelanguage", "googleapis", "com"])
-    url = f"https://{host}/v1beta/models/gemini-2.5-flash:generateContent?key={API_KEY}"
+        url = f"https://{host}/v1beta/models/gemini-3.5-flash-lite:generateContent?key={API_KEY}"
     payload = {"contents": [{"parts": [{"text": prompt_text}]}]}
     res = requests.post(url, json=payload, timeout=20)
     if res.status_code == 200:
