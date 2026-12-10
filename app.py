@@ -1,23 +1,35 @@
 import streamlit as st
-import pickle
 import numpy as np
 import pandas as pd
 from datetime import datetime
 from google import genai
+from sklearn.ensemble import RandomForestClassifier
 
-# 1. Google AI Studio SetupAPI_KEY
- # 1. Google AI Studio Setup
+st.set_page_config(page_title="Smart Loan Approval Predictor", page_icon="🏦", layout="wide")
+
+# 1. Google AI Studio Setup
 try:
     API_KEY = st.secrets["GEMINI_API_KEY"]
 except Exception:
     API_KEY = "YOUR_LOCAL_API_KEY" 
 client = genai.Client(api_key=API_KEY)
 
-# 2. Load Trained ML Model
-with open('loan_model.pkl', 'rb') as f:
-    model = pickle.load(f)
+# 2. Train ML Model Directly (Fixes Pickle Version Mismatch)
+@st.cache_resource
+def load_and_train_model():
+    df = pd.read_csv('loan_data.csv')
+    df['Employment_Status'] = df['Employment_Status'].map({'Salaried': 1, 'Self-Employed': 0})
+    df['Education'] = df['Education'].map({'Graduate': 1, 'Not Graduate': 0})
+    df['Loan_Status'] = df['Loan_Status'].map({'Approved': 1, 'Rejected': 0})
 
-st.set_page_config(page_title="Smart Loan Approval Predictor", page_icon="🏦", layout="wide")
+    X = df[['ApplicantIncome', 'LoanAmount', 'Credit_Score', 'Employment_Status', 'Education']]
+    y = df['Loan_Status']
+
+    model = RandomForestClassifier(n_estimators=100, random_state=42)
+    model.fit(X, y)
+    return model
+
+model = load_and_train_model()
 
 if 'history' not in st.session_state:
     st.session_state.history = []
@@ -39,7 +51,8 @@ def calculate_emi(principal, annual_rate, years):
 def predict_loan(income, loan_amount, credit_score, employment, education):
     emp_val = 1 if employment == "Salaried" else 0
     edu_val = 1 if education == "Graduate" else 0
-    features = np.array([[income, loan_amount, credit_score, emp_val, edu_val]])
+    features = pd.DataFrame([[income, loan_amount, credit_score, emp_val, edu_val]], 
+                            columns=['ApplicantIncome', 'LoanAmount', 'Credit_Score', 'Employment_Status', 'Education'])
     pred = model.predict(features)[0]
     prob = model.predict_proba(features)[0][1] * 100
     status = "Eligible (Approved)" if pred == 1 else "Not Eligible (Rejected)"
@@ -93,7 +106,6 @@ with col2:
             st.warning("⚠️ High Debt Burden: Total EMIs exceed 50% of monthly income.")
         else:
             st.success("✅ Healthy Debt Burden: Total EMIs are within 50% of monthly income.")
-
 st.divider()
 
 if st.button("🔍 Evaluate Loan Eligibility", type="primary"):
@@ -142,7 +154,7 @@ if st.button("🔍 Evaluate Loan Eligibility", type="primary"):
                 In 3 concise bullet points in plain English, explain how their income, credit score, loan amount, and employment affected this result, and give 1 actionable improvement tip.
                 """
                 response = client.models.generate_content(
-                    model="gemini-3.5-flash-lite",
+                    model="gemini-2.5-flash",
                     contents=prompt
                 )
                 ai_summary = response.text
