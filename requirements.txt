@@ -3,3 +3,6 @@ pandas
 numpy
 scikit-learn
 google-genai
+plotly
+xgboost
+fpdf2
