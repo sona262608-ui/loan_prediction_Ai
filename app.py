@@ -20,15 +20,18 @@ except Exception:
     API_KEY = "YOUR_LOCAL_API_KEY"
 
 def ask_gemini_advisor(prompt_text):
-    base = "https://googleapis.com"
-    path = "/v1beta/models/gemini-2.5-flash:generateContent"
-    url = base + path + f"?key={API_KEY}"
+    host = ".".join(["generativelanguage", "googleapis", "com"])
+    url = f"https://{host}/v1beta/models/gemini-2.5-flash:generateContent?key={API_KEY}"
     payload = {"contents": [{"parts": [{"text": prompt_text}]}]}
     res = requests.post(url, json=payload, timeout=20)
     if res.status_code == 200:
-        return res.json()["candidates"][0]["content"]["parts"][0]["text"]
+        data = res.json()
+        first_cand = next(iter(data.get("candidates", [])))
+        first_part = next(iter(first_cand["content"]["parts"]))
+        return first_part["text"]
     else:
         raise Exception(f"HTTP {res.status_code}: {res.text}")
+
 
 # 2. Train & Compare ML Models (LR vs RF vs XGBoost)
 @st.cache_resource
