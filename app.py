@@ -186,10 +186,12 @@ if st.button("🔍 Evaluate Loan Eligibility", type="primary"):
                     'axis': {'range': [0, 100]},
                     'bar': {'color': "#2ecc71" if prob >= 65 else ("#f39c12" if prob >= 45 else "#e74c3c")},
                     'steps': [
-                        {'range':, 'color': "rgba(231, 76, 60, 0.2)"},
-                        {'range':, 'color': "rgba(243, 156, 18, 0.2)"},
-                        {'range':, 'color': "rgba(46, 204, 113, 0.2)"}
+                        {'range': (0, 45), 'color': "rgba(231, 76, 60, 0.2)"},
+                        {'range': (45, 65), 'color': "rgba(243, 156, 18, 0.2)"},
+                        {'range': (65, 100), 'color': "rgba(46, 204, 113, 0.2)"}
                     ]
+                     
+
                 }
             ))
             fig_gauge.update_layout(height=280, margin=dict(l=20, r=20, t=50, b=10))
