@@ -20,7 +20,9 @@ except Exception:
     API_KEY = "YOUR_LOCAL_API_KEY"
 
 def ask_gemini_advisor(prompt_text):
-    url = f"https://googleapis.com{API_KEY}"
+    base = "https://googleapis.com"
+    path = "/v1beta/models/gemini-2.5-flash:generateContent"
+    url = base + path + f"?key={API_KEY}"
     payload = {"contents": [{"parts": [{"text": prompt_text}]}]}
     res = requests.post(url, json=payload, timeout=20)
     if res.status_code == 200:
